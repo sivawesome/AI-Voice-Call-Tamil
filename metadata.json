@@ -1,0 +1,7 @@
+{
+  "name": "AI Voice Call (Tamil)",
+  "description": "An application that simulates an automated AI voice call to a user, interacts in the Tamil language, and collects responses using real-time voice transcription.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
